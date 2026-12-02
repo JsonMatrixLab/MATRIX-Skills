@@ -1,0 +1,10 @@
+MATRIX Skills
+Copyright 2026 MATRIX LAB
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The names "MATRIX LAB", "MATRIX Skills", and "Json" and related logos are not
+licensed under the Apache License (see Section 6 of the license).
+
+External AI models and third-party platforms referenced in skill instructions
+keep their own terms.
